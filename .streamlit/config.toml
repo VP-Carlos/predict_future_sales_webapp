@@ -1,0 +1,44 @@
+# Identidad visual: paleta sobria con azul petróleo como color principal y
+# ocre como acento. Las gráficas de Plotly usan los colores de cada tema
+# (chartCategoricalColors y chartSequentialColors), así que cambian de
+# paleta en el momento en que el usuario cambia el tema.
+
+[server]
+port = 8501
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+font = "sans-serif"
+baseRadius = "medium"
+
+[theme.light]
+primaryColor = "#1F5F8B"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F6F9"
+textColor = "#1E2A36"
+borderColor = "#D5DDE5"
+chartCategoricalColors = [
+    "#1F5F8B", "#C27C2C", "#5B8E7D", "#8C6BB1", "#B5525C",
+    "#4C9BC8", "#D9A441", "#6B7A8F", "#2E8B57", "#A0522D",
+]
+chartSequentialColors = [
+    "#EEF3F8", "#D6E3EF", "#B9CFE3", "#9DBCD4", "#7EA6C6",
+    "#5E8FB7", "#3D7DAA", "#2B6A97", "#1F5F8B", "#123E5E",
+]
+
+[theme.dark]
+primaryColor = "#6FA8D6"
+backgroundColor = "#0F1720"
+secondaryBackgroundColor = "#1A2633"
+textColor = "#E6EDF3"
+borderColor = "#2F3E4D"
+chartCategoricalColors = [
+    "#6FA8D6", "#E3A857", "#8CC7B0", "#B9A3DB", "#E08A92",
+    "#8FD0F0", "#F0C674", "#A3B1BF", "#7FD1A0", "#D9956A",
+]
+chartSequentialColors = [
+    "#16212C", "#1A3043", "#1F4E70", "#2A5F86", "#3A709B",
+    "#4F8FC0", "#6FA8D6", "#8DBCE0", "#ABCFEA", "#BFDDF5",
+]
