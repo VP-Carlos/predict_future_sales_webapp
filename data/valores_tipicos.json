@@ -1,0 +1,31 @@
+{
+ "tienda": 31,
+ "categoria": 40,
+ "producto": 21404,
+ "mes": 34,
+ "lag": {
+  "mediana": 1.0,
+  "minimo": 0.0,
+  "maximo": 20.0
+ },
+ "item_avg_cnt_lag_1": {
+  "mediana": 0.0909,
+  "minimo": 0.0,
+  "maximo": 19.5556
+ },
+ "shop_avg_cnt_lag_1": {
+  "mediana": 0.2128,
+  "minimo": 0.0,
+  "maximo": 1.7992
+ },
+ "shop_cat_avg_cnt_lag_1": {
+  "mediana": 0.25,
+  "minimo": 0.0,
+  "maximo": 20.0
+ },
+ "item_price_last": {
+  "mediana": 403.4092,
+  "minimo": 0.1,
+  "maximo": 50999.0
+ }
+}
