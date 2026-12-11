@@ -1,0 +1,28 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Cachés de Python y de herramientas
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Datos crudos de Kaggle: no se suben (sales_train.csv pesa más de 100 MB).
+# Los archivos agregados de data/ sí se versionan.
+*.csv.gz
+sales_train.csv
+
+# Secretos locales de Streamlit
+.streamlit/secrets.toml
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
